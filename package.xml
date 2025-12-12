@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>gazebo_detector</name>
+  <version>1.0.0</version>
+  <description>
+    Object detection system for Gazebo simulation using custom YOLOv8 models.
+    Supports training with Roboflow, CVAT, or COCO datasets.
+  </description>
+  <maintainer email="nicanor@example.com">Nicanor</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+  
+  <!-- Core ROS2 dependencies -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>vision_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>image_transport</exec_depend>
+  
+  <!-- Gazebo dependencies -->
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_ros_pkgs</exec_depend>
+  
+  <!-- Navigation (optional, for full autonomy) -->
+  <exec_depend>nav2_msgs</exec_depend>
+  
+  <!-- Python dependencies (installed via pip) -->
+  <!-- ultralytics, opencv-python, numpy, torch -->
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

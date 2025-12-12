@@ -1,0 +1,46 @@
+running egg_info
+creating build/gazebo_detector/gazebo_detector.egg-info
+writing build/gazebo_detector/gazebo_detector.egg-info/PKG-INFO
+writing dependency_links to build/gazebo_detector/gazebo_detector.egg-info/dependency_links.txt
+writing entry points to build/gazebo_detector/gazebo_detector.egg-info/entry_points.txt
+writing requirements to build/gazebo_detector/gazebo_detector.egg-info/requires.txt
+writing top-level names to build/gazebo_detector/gazebo_detector.egg-info/top_level.txt
+writing manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+reading manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+writing manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build
+creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib
+creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+copying gazebo_detector/__init__.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+copying gazebo_detector/detector_node.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+copying gazebo_detector/controller_node.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+running install
+running install_lib
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/__init__.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/detector_node.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/controller_node.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/__init__.py to __init__.cpython-311.pyc
+byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/detector_node.py to detector_node.cpython-311.pyc
+byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/controller_node.py to controller_node.cpython-311.pyc
+running install_data
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index/packages
+copying resource/gazebo_detector -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index/packages
+copying package.xml -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/launch
+copying launch/detection_system.launch.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/launch
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/config
+copying config/detector_params.yaml -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/config
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/worlds
+copying worlds/detection_world.sdf -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/worlds
+creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/models
+running install_egg_info
+Copying build/gazebo_detector/gazebo_detector.egg-info to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector-1.0.0-py3.11.egg-info
+running install_scripts
+Installing controller_node script to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/bin
+Installing detector_node script to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/bin
+writing list of installed files to '/Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/install.log'

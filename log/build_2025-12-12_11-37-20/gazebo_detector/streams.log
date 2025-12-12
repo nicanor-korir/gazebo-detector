@@ -1,0 +1,48 @@
+[1.313s] Invoking command in '/Users/nicanor/Downloads/gazebo_detector': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/prefix_override:/Users/nicanor/miniforge3/envs/ros_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/nicanor/miniforge3/envs/ros_env/bin/env /Users/nicanor/miniforge3/envs/ros_env/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/gazebo_detector build --build-base /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build install --record /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/install.log --single-version-externally-managed install_data
+[1.734s] running egg_info
+[1.735s] creating build/gazebo_detector/gazebo_detector.egg-info
+[1.735s] writing build/gazebo_detector/gazebo_detector.egg-info/PKG-INFO
+[1.736s] writing dependency_links to build/gazebo_detector/gazebo_detector.egg-info/dependency_links.txt
+[1.736s] writing entry points to build/gazebo_detector/gazebo_detector.egg-info/entry_points.txt
+[1.736s] writing requirements to build/gazebo_detector/gazebo_detector.egg-info/requires.txt
+[1.737s] writing top-level names to build/gazebo_detector/gazebo_detector.egg-info/top_level.txt
+[1.737s] writing manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+[1.740s] reading manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+[1.741s] writing manifest file 'build/gazebo_detector/gazebo_detector.egg-info/SOURCES.txt'
+[1.742s] running build
+[1.742s] running build_py
+[1.742s] creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build
+[1.742s] creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib
+[1.742s] creating /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+[1.742s] copying gazebo_detector/__init__.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+[1.743s] copying gazebo_detector/detector_node.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+[1.744s] copying gazebo_detector/controller_node.py -> /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector
+[1.745s] running install
+[1.745s] running install_lib
+[1.747s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+[1.747s] copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/__init__.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+[1.747s] copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/detector_node.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+[1.748s] copying /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build/lib/gazebo_detector/controller_node.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector
+[1.749s] byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/__init__.py to __init__.cpython-311.pyc
+[1.751s] byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/detector_node.py to detector_node.cpython-311.pyc
+[1.757s] byte-compiling /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector/controller_node.py to controller_node.cpython-311.pyc
+[1.762s] running install_data
+[1.762s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index
+[1.762s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index
+[1.763s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index/packages
+[1.763s] copying resource/gazebo_detector -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/ament_index/resource_index/packages
+[1.763s] copying package.xml -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector
+[1.764s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/launch
+[1.764s] copying launch/detection_system.launch.py -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/launch
+[1.765s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/config
+[1.765s] copying config/detector_params.yaml -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/config
+[1.766s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/worlds
+[1.766s] copying worlds/detection_world.sdf -> /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/worlds
+[1.768s] creating /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/share/gazebo_detector/models
+[1.768s] running install_egg_info
+[1.774s] Copying build/gazebo_detector/gazebo_detector.egg-info to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages/gazebo_detector-1.0.0-py3.11.egg-info
+[1.780s] running install_scripts
+[1.843s] Installing controller_node script to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/bin
+[1.844s] Installing detector_node script to /Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/bin
+[1.845s] writing list of installed files to '/Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/install.log'
+[1.955s] Invoked command in '/Users/nicanor/Downloads/gazebo_detector' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/prefix_override:/Users/nicanor/miniforge3/envs/ros_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/nicanor/Downloads/gazebo_detector/install/gazebo_detector/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/nicanor/miniforge3/envs/ros_env/bin/env /Users/nicanor/miniforge3/envs/ros_env/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/gazebo_detector build --build-base /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/build install --record /Users/nicanor/Downloads/gazebo_detector/build/gazebo_detector/install.log --single-version-externally-managed install_data

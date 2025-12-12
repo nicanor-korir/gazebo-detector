@@ -1,0 +1,58 @@
+# Gazebo Detector Configuration
+# Adjust these parameters based on your setup and model
+
+gazebo_detector_node:
+  ros__parameters:
+    # Model configuration
+    model_path: "models/best.pt"        # Path to YOLOv8 weights
+    confidence_threshold: 0.5            # Minimum detection confidence
+    iou_threshold: 0.45                  # NMS IoU threshold
+    device: "cuda:0"                     # "cuda:0" for GPU, "cpu" for CPU
+    
+    # Topic configuration
+    image_topic: "/camera/image_raw"
+    depth_topic: "/camera/depth/image_raw"
+    camera_info_topic: "/camera/camera_info"
+    
+    # Performance
+    publish_annotated: true              # Publish image with drawn boxes
+    target_fps: 15.0                     # Max inference rate
+    
+    # Frame IDs
+    camera_frame: "camera_link"
+    base_frame: "base_link"
+
+detection_controller:
+  ros__parameters:
+    # Target objects to pick (class names from your model)
+    target_classes:
+      - "box"
+      - "cardboard_box"
+      - "bottle"
+      - "cup"
+      - "pallet"
+    
+    # Navigation parameters
+    approach_distance: 0.5               # Distance to stop from object (meters)
+    search_angular_speed: 0.3            # Rotation speed when searching (rad/s)
+    max_linear_speed: 0.5                # Maximum forward speed (m/s)
+    
+    # Detection tracking
+    detection_timeout: 2.0               # Seconds before losing track of object
+    
+    # Visual servoing gains
+    angular_gain: 0.002                  # P-gain for centering object
+    linear_gain: 0.5                     # P-gain for approach speed
+
+# Robot-specific camera topics (examples for common robots)
+# TurtleBot3:
+#   image_topic: "/camera/rgb/image_raw"
+#   depth_topic: "/camera/depth/image_raw"
+#
+# Fetch:
+#   image_topic: "/head_camera/rgb/image_raw"
+#   depth_topic: "/head_camera/depth/image_raw"
+#
+# Universal Robots + RealSense:
+#   image_topic: "/camera/color/image_raw"
+#   depth_topic: "/camera/aligned_depth_to_color/image_raw"
